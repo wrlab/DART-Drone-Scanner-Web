@@ -25,7 +25,7 @@ An iPhone scanner app for our indoor autonomous scanning pipeline.
 It uses ARKit on the phone to estimate device pose and packages RGB, depth, and camera parameters for the planner and controller components. The UI combines WKWebView (A-Frame based workspace) with AR rendering.
 
 This repository is part of the **DART** open-source / open mechanical design project.
-
+*Original code by [She456](https://github.com/She456).*
 ---
 
 ## Key Features
@@ -33,11 +33,6 @@ This repository is part of the **DART** open-source / open mechanical design pro
 - **Planner bridge:** streams RGB/Depth and camera parameters to the planning stack via a simple network bridge (WebRTC/signaling).
 - **Web workspace integration:** in-app WKWebView for A-Frame–based monitoring and controls.
 - **Optional recording:** H.264 4K video recording for online monitor.
-
----
-
-## Authors
-This code was originally developed by [She456](https://github.com/She456) as part of the DART project.
 
 ---
 
