@@ -27,6 +27,7 @@ It uses ARKit on the phone to estimate device pose and packages RGB, depth, and 
 This repository is part of the **DART** open-source / open mechanical design project.
 
 *Original code by [She456](https://github.com/She456).*
+
 ---
 
 ## Key Features
