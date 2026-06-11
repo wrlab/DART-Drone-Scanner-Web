@@ -1,0 +1,819 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18205E00245B5C010040DCEB /* WebpageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18205DFF245B5C010040DCEB /* WebpageViewController.swift */; };
+		183395C4245C47F3006DE616 /* WebpageViewController+ARKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183395C3245C47F3006DE616 /* WebpageViewController+ARKit.swift */; };
+		185BDCD225D0F0D100DEC502 /* NSObjectExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185BDCD125D0F0D100DEC502 /* NSObjectExtension.swift */; };
+		185BDCD625D1083100DEC502 /* SocketIO in Frameworks */ = {isa = PBXBuildFile; productRef = 185BDCD525D1083100DEC502 /* SocketIO */; };
+		185BDCF525D1577B00DEC502 /* RTCPeer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185BDCF425D1577B00DEC502 /* RTCPeer.swift */; };
+		185BDCF825D2705200DEC502 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 185BDCF725D2705200DEC502 /* WebRTC */; };
+		185BDCFC25D7CF4B00DEC502 /* WebRTCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185BDCFB25D7CF4B00DEC502 /* WebRTCClient.swift */; };
+		18643F5A2484BACA00D0AE63 /* WebpageViewController+WKUIDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18643F592484BACA00D0AE63 /* WebpageViewController+WKUIDelegate.swift */; };
+		18BE0648245D7B92005FE4A5 /* NavigationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BE0647245D7B92005FE4A5 /* NavigationViewController.swift */; };
+		18CC4EE52599F179004A9B0F /* TargetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CC4EE42599F179004A9B0F /* TargetModel.swift */; };
+		18CCD60E25DF6A1800D3C805 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD60D25DF6A1800D3C805 /* Shaders.metal */; };
+		18CCD61025E24A8E00D3C805 /* DispatchTimeExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD60F25E24A8D00D3C805 /* DispatchTimeExtension.swift */; };
+		18CCD61225E2564900D3C805 /* CVPixelBufferExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD61125E2564900D3C805 /* CVPixelBufferExtension.swift */; };
+		18CCD61A25EDDB9B00D3C805 /* DictionaryExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD61925EDDB9A00D3C805 /* DictionaryExtension.swift */; };
+		18CCD62425EE112500D3C805 /* WXR_BrowserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD62325EE112500D3C805 /* WXR_BrowserTests.swift */; };
+		18CCD62D25EE1AC600D3C805 /* BindedObjectHandle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD62C25EE1AC600D3C805 /* BindedObjectHandle.swift */; };
+		18CCD63025EE7D1700D3C805 /* ArrayExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD62F25EE7D1700D3C805 /* ArrayExtension.swift */; };
+		18CCD63325EE84E200D3C805 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD63225EE84E200D3C805 /* Renderer.swift */; };
+		18CCD64925F07FCC00D3C805 /* MetalNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCD64825F07FCC00D3C805 /* MetalNode.swift */; };
+		18D0FB9B245FD86E004FB37F /* DataExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D0FB9A245FD86E004FB37F /* DataExtension.swift */; };
+		18D0FB9D245FDA60004FB37F /* SimdExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D0FB9C245FDA60004FB37F /* SimdExtension.swift */; };
+		18D0FB9F245FE2B9004FB37F /* WebpageViewController+WKNavigationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D0FB9E245FE2B9004FB37F /* WebpageViewController+WKNavigationDelegate.swift */; };
+		18D0FBA1245FE7EF004FB37F /* WebpageViewController+WKScriptMessageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D0FBA0245FE7EF004FB37F /* WebpageViewController+WKScriptMessageHandler.swift */; };
+		18F8142423FAAF91000EE7DB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F8142323FAAF91000EE7DB /* AppDelegate.swift */; };
+		18F8142623FAAF91000EE7DB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F8142523FAAF91000EE7DB /* SceneDelegate.swift */; };
+		18F8142823FAAF91000EE7DB /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F8142723FAAF91000EE7DB /* MainViewController.swift */; };
+		18F8142B23FAAF91000EE7DB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 18F8142923FAAF91000EE7DB /* Main.storyboard */; };
+		18F8142D23FAAF93000EE7DB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18F8142C23FAAF93000EE7DB /* Assets.xcassets */; };
+		18F8143023FAAF93000EE7DB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 18F8142E23FAAF93000EE7DB /* LaunchScreen.storyboard */; };
+		18F8145A23FBBA03000EE7DB /* art.scnassets in Resources */ = {isa = PBXBuildFile; fileRef = 18F8145923FBBA03000EE7DB /* art.scnassets */; };
+		4E341C0EA554EA426816174A /* Pods_WXR_BrowserTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A439FBD59410859AB397C72 /* Pods_WXR_BrowserTests.framework */; };
+		9589418719550859533D8415 /* Pods_WXR_Browser.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 949160A0A580361255B655A3 /* Pods_WXR_Browser.framework */; };
+		CA0BA4102C9D618600067895 /* WebpageViewController+Socket.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0BA40F2C9D618600067895 /* WebpageViewController+Socket.swift */; };
+		CA253F452A1369DF008E4E9E /* INSCameraSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA253F442A1369DF008E4E9E /* INSCameraSDK.framework */; };
+		CA253F472A1369E9008E4E9E /* INSCoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA253F462A1369E9008E4E9E /* INSCoreMedia.framework */; };
+		CA253F482A136A14008E4E9E /* INSCameraSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CA253F442A1369DF008E4E9E /* INSCameraSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CA253F492A136A18008E4E9E /* INSCoreMedia.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CA253F462A1369E9008E4E9E /* INSCoreMedia.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		CA3300532D9507E6004B2360 /* VideoRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3300522D9507E6004B2360 /* VideoRecorder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		18CCD62625EE112600D3C805 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 18F8141823FAAF91000EE7DB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18F8141F23FAAF91000EE7DB;
+			remoteInfo = "WXR Browser";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		185BDCEF25D124E700DEC502 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				CA253F492A136A18008E4E9E /* INSCoreMedia.framework in Embed Frameworks */,
+				CA253F482A136A14008E4E9E /* INSCameraSDK.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02E3C1CC6C11FDA3927D5C74 /* Pods-WXR Browser.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WXR Browser.debug.xcconfig"; path = "Target Support Files/Pods-WXR Browser/Pods-WXR Browser.debug.xcconfig"; sourceTree = "<group>"; };
+		18205DFF245B5C010040DCEB /* WebpageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebpageViewController.swift; sourceTree = "<group>"; };
+		183395C3245C47F3006DE616 /* WebpageViewController+ARKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebpageViewController+ARKit.swift"; sourceTree = "<group>"; };
+		185BDCD125D0F0D100DEC502 /* NSObjectExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NSObjectExtension.swift; sourceTree = "<group>"; };
+		185BDCF425D1577B00DEC502 /* RTCPeer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RTCPeer.swift; sourceTree = "<group>"; };
+		185BDCFB25D7CF4B00DEC502 /* WebRTCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRTCClient.swift; sourceTree = "<group>"; };
+		18643F592484BACA00D0AE63 /* WebpageViewController+WKUIDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebpageViewController+WKUIDelegate.swift"; sourceTree = "<group>"; };
+		18BE0647245D7B92005FE4A5 /* NavigationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationViewController.swift; sourceTree = "<group>"; };
+		18CC4EE42599F179004A9B0F /* TargetModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetModel.swift; sourceTree = "<group>"; };
+		18CCD60D25DF6A1800D3C805 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
+		18CCD60F25E24A8D00D3C805 /* DispatchTimeExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DispatchTimeExtension.swift; sourceTree = "<group>"; };
+		18CCD61125E2564900D3C805 /* CVPixelBufferExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CVPixelBufferExtension.swift; sourceTree = "<group>"; };
+		18CCD61925EDDB9A00D3C805 /* DictionaryExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryExtension.swift; sourceTree = "<group>"; };
+		18CCD62125EE112500D3C805 /* WXR BrowserTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WXR BrowserTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		18CCD62325EE112500D3C805 /* WXR_BrowserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WXR_BrowserTests.swift; sourceTree = "<group>"; };
+		18CCD62525EE112600D3C805 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		18CCD62C25EE1AC600D3C805 /* BindedObjectHandle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BindedObjectHandle.swift; sourceTree = "<group>"; };
+		18CCD62F25EE7D1700D3C805 /* ArrayExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrayExtension.swift; sourceTree = "<group>"; };
+		18CCD63225EE84E200D3C805 /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
+		18CCD64825F07FCC00D3C805 /* MetalNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalNode.swift; sourceTree = "<group>"; };
+		18CCD64D25F22A6D00D3C805 /* ShaderTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTypes.h; sourceTree = "<group>"; };
+		18D0FB9A245FD86E004FB37F /* DataExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExtension.swift; sourceTree = "<group>"; };
+		18D0FB9C245FDA60004FB37F /* SimdExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimdExtension.swift; sourceTree = "<group>"; };
+		18D0FB9E245FE2B9004FB37F /* WebpageViewController+WKNavigationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebpageViewController+WKNavigationDelegate.swift"; sourceTree = "<group>"; };
+		18D0FBA0245FE7EF004FB37F /* WebpageViewController+WKScriptMessageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebpageViewController+WKScriptMessageHandler.swift"; sourceTree = "<group>"; };
+		18F8142023FAAF91000EE7DB /* WXR Browser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WXR Browser.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		18F8142323FAAF91000EE7DB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		18F8142523FAAF91000EE7DB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		18F8142723FAAF91000EE7DB /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		18F8142A23FAAF91000EE7DB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		18F8142C23FAAF93000EE7DB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		18F8142F23FAAF93000EE7DB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		18F8143123FAAF93000EE7DB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		18F8145923FBBA03000EE7DB /* art.scnassets */ = {isa = PBXFileReference; lastKnownFileType = wrapper.scnassets; path = art.scnassets; sourceTree = "<group>"; };
+		2A439FBD59410859AB397C72 /* Pods_WXR_BrowserTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WXR_BrowserTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E8EE2F460F8712BDF346EF5 /* Pods-WXR BrowserTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WXR BrowserTests.debug.xcconfig"; path = "Target Support Files/Pods-WXR BrowserTests/Pods-WXR BrowserTests.debug.xcconfig"; sourceTree = "<group>"; };
+		949160A0A580361255B655A3 /* Pods_WXR_Browser.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WXR_Browser.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B526E55D85BB7EEC75B46626 /* Pods-WXR Browser.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WXR Browser.release.xcconfig"; path = "Target Support Files/Pods-WXR Browser/Pods-WXR Browser.release.xcconfig"; sourceTree = "<group>"; };
+		CA0BA40F2C9D618600067895 /* WebpageViewController+Socket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebpageViewController+Socket.swift"; sourceTree = "<group>"; };
+		CA253F442A1369DF008E4E9E /* INSCameraSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = INSCameraSDK.framework; path = Frameworks/INSCameraSDK.framework; sourceTree = "<group>"; };
+		CA253F462A1369E9008E4E9E /* INSCoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = INSCoreMedia.framework; path = Frameworks/INSCoreMedia.framework; sourceTree = "<group>"; };
+		CA3300522D9507E6004B2360 /* VideoRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoRecorder.swift; sourceTree = "<group>"; };
+		DA52CEDC295EEF40230537A4 /* Pods-WXR BrowserTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WXR BrowserTests.release.xcconfig"; path = "Target Support Files/Pods-WXR BrowserTests/Pods-WXR BrowserTests.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		18CCD61E25EE112500D3C805 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E341C0EA554EA426816174A /* Pods_WXR_BrowserTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18F8141D23FAAF91000EE7DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				185BDCD625D1083100DEC502 /* SocketIO in Frameworks */,
+				CA253F472A1369E9008E4E9E /* INSCoreMedia.framework in Frameworks */,
+				CA253F452A1369DF008E4E9E /* INSCameraSDK.framework in Frameworks */,
+				185BDCF825D2705200DEC502 /* WebRTC in Frameworks */,
+				9589418719550859533D8415 /* Pods_WXR_Browser.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		183395C5245C48EC006DE616 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				18BE0647245D7B92005FE4A5 /* NavigationViewController.swift */,
+				18F8142723FAAF91000EE7DB /* MainViewController.swift */,
+				18205DFF245B5C010040DCEB /* WebpageViewController.swift */,
+				183395C3245C47F3006DE616 /* WebpageViewController+ARKit.swift */,
+				CA0BA40F2C9D618600067895 /* WebpageViewController+Socket.swift */,
+				18D0FB9E245FE2B9004FB37F /* WebpageViewController+WKNavigationDelegate.swift */,
+				18643F592484BACA00D0AE63 /* WebpageViewController+WKUIDelegate.swift */,
+				18D0FBA0245FE7EF004FB37F /* WebpageViewController+WKScriptMessageHandler.swift */,
+				185BDCFB25D7CF4B00DEC502 /* WebRTCClient.swift */,
+				CA3300522D9507E6004B2360 /* VideoRecorder.swift */,
+				185BDCF425D1577B00DEC502 /* RTCPeer.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		185BB57525A42FAC00E6026E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				18CC4EE42599F179004A9B0F /* TargetModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		185BB57725A42FC500E6026E /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				18D0FB9A245FD86E004FB37F /* DataExtension.swift */,
+				18D0FB9C245FDA60004FB37F /* SimdExtension.swift */,
+				185BDCD125D0F0D100DEC502 /* NSObjectExtension.swift */,
+				18CCD60F25E24A8D00D3C805 /* DispatchTimeExtension.swift */,
+				18CCD61125E2564900D3C805 /* CVPixelBufferExtension.swift */,
+				18CCD61925EDDB9A00D3C805 /* DictionaryExtension.swift */,
+				18CCD62F25EE7D1700D3C805 /* ArrayExtension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		18CCD62225EE112500D3C805 /* WXR BrowserTests */ = {
+			isa = PBXGroup;
+			children = (
+				18CCD62C25EE1AC600D3C805 /* BindedObjectHandle.swift */,
+				18CCD62325EE112500D3C805 /* WXR_BrowserTests.swift */,
+				18CCD62525EE112600D3C805 /* Info.plist */,
+			);
+			path = "WXR BrowserTests";
+			sourceTree = "<group>";
+		};
+		18CCD64E25F22E5A00D3C805 /* Renderer */ = {
+			isa = PBXGroup;
+			children = (
+				18CCD63225EE84E200D3C805 /* Renderer.swift */,
+				18CCD64D25F22A6D00D3C805 /* ShaderTypes.h */,
+				18CCD60D25DF6A1800D3C805 /* Shaders.metal */,
+				18CCD64825F07FCC00D3C805 /* MetalNode.swift */,
+			);
+			path = Renderer;
+			sourceTree = "<group>";
+		};
+		18F8141723FAAF91000EE7DB = {
+			isa = PBXGroup;
+			children = (
+				18F8142223FAAF91000EE7DB /* WXR Browser */,
+				18CCD62225EE112500D3C805 /* WXR BrowserTests */,
+				18F8142123FAAF91000EE7DB /* Products */,
+				39F65A332783299E00473D9F /* Frameworks */,
+				6C37B026A0E51FE11C19DB73 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		18F8142123FAAF91000EE7DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				18F8142023FAAF91000EE7DB /* WXR Browser.app */,
+				18CCD62125EE112500D3C805 /* WXR BrowserTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		18F8142223FAAF91000EE7DB /* WXR Browser */ = {
+			isa = PBXGroup;
+			children = (
+				18F8142323FAAF91000EE7DB /* AppDelegate.swift */,
+				18F8142523FAAF91000EE7DB /* SceneDelegate.swift */,
+				183395C5245C48EC006DE616 /* ViewControllers */,
+				18CCD64E25F22E5A00D3C805 /* Renderer */,
+				185BB57725A42FC500E6026E /* Extensions */,
+				185BB57525A42FAC00E6026E /* Models */,
+				18F8142923FAAF91000EE7DB /* Main.storyboard */,
+				18F8142E23FAAF93000EE7DB /* LaunchScreen.storyboard */,
+				18F8145923FBBA03000EE7DB /* art.scnassets */,
+				18F8142C23FAAF93000EE7DB /* Assets.xcassets */,
+				18F8143123FAAF93000EE7DB /* Info.plist */,
+			);
+			path = "WXR Browser";
+			sourceTree = "<group>";
+		};
+		39F65A332783299E00473D9F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CA253F442A1369DF008E4E9E /* INSCameraSDK.framework */,
+				CA253F462A1369E9008E4E9E /* INSCoreMedia.framework */,
+				949160A0A580361255B655A3 /* Pods_WXR_Browser.framework */,
+				2A439FBD59410859AB397C72 /* Pods_WXR_BrowserTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6C37B026A0E51FE11C19DB73 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				02E3C1CC6C11FDA3927D5C74 /* Pods-WXR Browser.debug.xcconfig */,
+				B526E55D85BB7EEC75B46626 /* Pods-WXR Browser.release.xcconfig */,
+				5E8EE2F460F8712BDF346EF5 /* Pods-WXR BrowserTests.debug.xcconfig */,
+				DA52CEDC295EEF40230537A4 /* Pods-WXR BrowserTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		18CCD62025EE112500D3C805 /* WXR BrowserTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18CCD62825EE112600D3C805 /* Build configuration list for PBXNativeTarget "WXR BrowserTests" */;
+			buildPhases = (
+				55E6C93936E1A2A5F8431E4E /* [CP] Check Pods Manifest.lock */,
+				18CCD61D25EE112500D3C805 /* Sources */,
+				18CCD61E25EE112500D3C805 /* Frameworks */,
+				18CCD61F25EE112500D3C805 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				18CCD62725EE112600D3C805 /* PBXTargetDependency */,
+			);
+			name = "WXR BrowserTests";
+			productName = "WXR BrowserTests";
+			productReference = 18CCD62125EE112500D3C805 /* WXR BrowserTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		18F8141F23FAAF91000EE7DB /* WXR Browser */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 18F8143423FAAF93000EE7DB /* Build configuration list for PBXNativeTarget "WXR Browser" */;
+			buildPhases = (
+				4C943C4606FCBB46A13C2775 /* [CP] Check Pods Manifest.lock */,
+				18F8141C23FAAF91000EE7DB /* Sources */,
+				18F8141D23FAAF91000EE7DB /* Frameworks */,
+				18F8141E23FAAF91000EE7DB /* Resources */,
+				185BDCEF25D124E700DEC502 /* Embed Frameworks */,
+				185BDCF925D2709000DEC502 /* ShellScript */,
+				4442AB1EF184DC1D63370DB8 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WXR Browser";
+			packageProductDependencies = (
+				185BDCD525D1083100DEC502 /* SocketIO */,
+				185BDCF725D2705200DEC502 /* WebRTC */,
+			);
+			productName = "WXR Browser";
+			productReference = 18F8142023FAAF91000EE7DB /* WXR Browser.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		18F8141823FAAF91000EE7DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1320;
+				ORGANIZATIONNAME = WRL;
+				TargetAttributes = {
+					18CCD62025EE112500D3C805 = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = 18F8141F23FAAF91000EE7DB;
+					};
+					18F8141F23FAAF91000EE7DB = {
+						CreatedOnToolsVersion = 11.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 18F8141B23FAAF91000EE7DB /* Build configuration list for PBXProject "WXR Browser" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 18F8141723FAAF91000EE7DB;
+			packageReferences = (
+				185BDCD425D1083100DEC502 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */,
+				185BDCF625D2705200DEC502 /* XCRemoteSwiftPackageReference "WebRTC" */,
+			);
+			productRefGroup = 18F8142123FAAF91000EE7DB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				18F8141F23FAAF91000EE7DB /* WXR Browser */,
+				18CCD62025EE112500D3C805 /* WXR BrowserTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		18CCD61F25EE112500D3C805 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18F8141E23FAAF91000EE7DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18F8143023FAAF93000EE7DB /* LaunchScreen.storyboard in Resources */,
+				18F8145A23FBBA03000EE7DB /* art.scnassets in Resources */,
+				18F8142D23FAAF93000EE7DB /* Assets.xcassets in Resources */,
+				18F8142B23FAAF91000EE7DB /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		185BDCF925D2709000DEC502 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\nfind \"${CODESIGNING_FOLDER_PATH}\" -name '*.framework' -print0 | while read -d $'\\0' framework \ndo \n    codesign --force --deep --sign \"${EXPANDED_CODE_SIGN_IDENTITY}\" --preserve-metadata=identifier,entitlements --timestamp=none \"${framework}\" \ndone\n";
+		};
+		4442AB1EF184DC1D63370DB8 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WXR Browser/Pods-WXR Browser-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WXR Browser/Pods-WXR Browser-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WXR Browser/Pods-WXR Browser-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4C943C4606FCBB46A13C2775 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-WXR Browser-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		55E6C93936E1A2A5F8431E4E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-WXR BrowserTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18CCD61D25EE112500D3C805 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18CCD62D25EE1AC600D3C805 /* BindedObjectHandle.swift in Sources */,
+				18CCD62425EE112500D3C805 /* WXR_BrowserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		18F8141C23FAAF91000EE7DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18CCD61025E24A8E00D3C805 /* DispatchTimeExtension.swift in Sources */,
+				18CCD64925F07FCC00D3C805 /* MetalNode.swift in Sources */,
+				18CCD61225E2564900D3C805 /* CVPixelBufferExtension.swift in Sources */,
+				185BDCD225D0F0D100DEC502 /* NSObjectExtension.swift in Sources */,
+				18BE0648245D7B92005FE4A5 /* NavigationViewController.swift in Sources */,
+				18F8142823FAAF91000EE7DB /* MainViewController.swift in Sources */,
+				CA0BA4102C9D618600067895 /* WebpageViewController+Socket.swift in Sources */,
+				18F8142423FAAF91000EE7DB /* AppDelegate.swift in Sources */,
+				18F8142623FAAF91000EE7DB /* SceneDelegate.swift in Sources */,
+				18D0FB9B245FD86E004FB37F /* DataExtension.swift in Sources */,
+				18643F5A2484BACA00D0AE63 /* WebpageViewController+WKUIDelegate.swift in Sources */,
+				CA3300532D9507E6004B2360 /* VideoRecorder.swift in Sources */,
+				18CC4EE52599F179004A9B0F /* TargetModel.swift in Sources */,
+				18CCD60E25DF6A1800D3C805 /* Shaders.metal in Sources */,
+				18D0FBA1245FE7EF004FB37F /* WebpageViewController+WKScriptMessageHandler.swift in Sources */,
+				18D0FB9D245FDA60004FB37F /* SimdExtension.swift in Sources */,
+				18D0FB9F245FE2B9004FB37F /* WebpageViewController+WKNavigationDelegate.swift in Sources */,
+				185BDCFC25D7CF4B00DEC502 /* WebRTCClient.swift in Sources */,
+				18CCD63025EE7D1700D3C805 /* ArrayExtension.swift in Sources */,
+				18CCD63325EE84E200D3C805 /* Renderer.swift in Sources */,
+				18CCD61A25EDDB9B00D3C805 /* DictionaryExtension.swift in Sources */,
+				185BDCF525D1577B00DEC502 /* RTCPeer.swift in Sources */,
+				183395C4245C47F3006DE616 /* WebpageViewController+ARKit.swift in Sources */,
+				18205E00245B5C010040DCEB /* WebpageViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		18CCD62725EE112600D3C805 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18F8141F23FAAF91000EE7DB /* WXR Browser */;
+			targetProxy = 18CCD62625EE112600D3C805 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		18F8142923FAAF91000EE7DB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				18F8142A23FAAF91000EE7DB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		18F8142E23FAAF93000EE7DB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				18F8142F23FAAF93000EE7DB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		18CCD62925EE112600D3C805 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E8EE2F460F8712BDF346EF5 /* Pods-WXR BrowserTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QTJX5Y895K;
+				INFOPLIST_FILE = "WXR BrowserTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.re.kist.WXR-BrowserTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WXR Browser.app/WXR Browser";
+			};
+			name = Debug;
+		};
+		18CCD62A25EE112600D3C805 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA52CEDC295EEF40230537A4 /* Pods-WXR BrowserTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QTJX5Y895K;
+				INFOPLIST_FILE = "WXR BrowserTests/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.re.kist.WXR-BrowserTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WXR Browser.app/WXR Browser";
+			};
+			name = Release;
+		};
+		18F8143223FAAF93000EE7DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		18F8143323FAAF93000EE7DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		18F8143523FAAF93000EE7DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 02E3C1CC6C11FDA3927D5C74 /* Pods-WXR Browser.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17.2.2020;
+				DEVELOPMENT_TEAM = QTJX5Y895K;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "WXR Browser/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.re.kist.WXR-Browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "WXR Browser/Renderer/ShaderTypes.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Debug;
+		};
+		18F8143623FAAF93000EE7DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B526E55D85BB7EEC75B46626 /* Pods-WXR Browser.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 17.2.2020;
+				DEVELOPMENT_TEAM = QTJX5Y895K;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Frameworks",
+				);
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = "WXR Browser/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kr.re.kist.WXR-Browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "WXR Browser/Renderer/ShaderTypes.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18CCD62825EE112600D3C805 /* Build configuration list for PBXNativeTarget "WXR BrowserTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18CCD62925EE112600D3C805 /* Debug */,
+				18CCD62A25EE112600D3C805 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		18F8141B23FAAF91000EE7DB /* Build configuration list for PBXProject "WXR Browser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18F8143223FAAF93000EE7DB /* Debug */,
+				18F8143323FAAF93000EE7DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		18F8143423FAAF93000EE7DB /* Build configuration list for PBXNativeTarget "WXR Browser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18F8143523FAAF93000EE7DB /* Debug */,
+				18F8143623FAAF93000EE7DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		185BDCD425D1083100DEC502 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/socketio/socket.io-client-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 16.0.0;
+			};
+		};
+		185BDCF625D2705200DEC502 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alexpiezo/WebRTC.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 95.4638.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		185BDCD525D1083100DEC502 /* SocketIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 185BDCD425D1083100DEC502 /* XCRemoteSwiftPackageReference "socket.io-client-swift" */;
+			productName = SocketIO;
+		};
+		185BDCF725D2705200DEC502 /* WebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 185BDCF625D2705200DEC502 /* XCRemoteSwiftPackageReference "WebRTC" */;
+			productName = WebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 18F8141823FAAF91000EE7DB /* Project object */;
+}

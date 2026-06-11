@@ -1,0 +1,8 @@
+${PODS_ROOT}/Target Support Files/Pods-WXR Browser/Pods-WXR Browser-frameworks.sh
+${BUILT_PRODUCTS_DIR}/BitByteData/BitByteData.framework
+${BUILT_PRODUCTS_DIR}/CocoaAsyncSocket/CocoaAsyncSocket.framework
+${BUILT_PRODUCTS_DIR}/DataCompression/DataCompression.framework
+${BUILT_PRODUCTS_DIR}/ObjectMapper/ObjectMapper.framework
+${BUILT_PRODUCTS_DIR}/RBSManager/RBSManager.framework
+${BUILT_PRODUCTS_DIR}/SWCompression/SWCompression.framework
+${BUILT_PRODUCTS_DIR}/Starscream/Starscream.framework

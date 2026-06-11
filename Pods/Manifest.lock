@@ -1,0 +1,79 @@
+PODS:
+  - BitByteData (2.0.4)
+  - CocoaAsyncSocket (7.6.5)
+  - DataCompression (3.8.0)
+  - ObjectMapper (4.2.0)
+  - RBSManager (0.4):
+    - ObjectMapper (~> 4.2)
+    - Starscream (~> 3.1.1)
+  - Starscream (3.1.1)
+  - SWCompression (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/BZip2 (= 4.8.6)
+    - SWCompression/Deflate (= 4.8.6)
+    - SWCompression/GZip (= 4.8.6)
+    - SWCompression/LZ4 (= 4.8.6)
+    - SWCompression/LZMA (= 4.8.6)
+    - SWCompression/LZMA2 (= 4.8.6)
+    - SWCompression/SevenZip (= 4.8.6)
+    - SWCompression/TAR (= 4.8.6)
+    - SWCompression/XZ (= 4.8.6)
+    - SWCompression/ZIP (= 4.8.6)
+    - SWCompression/Zlib (= 4.8.6)
+  - SWCompression/BZip2 (4.8.6):
+    - BitByteData (~> 2.0)
+  - SWCompression/Deflate (4.8.6):
+    - BitByteData (~> 2.0)
+  - SWCompression/GZip (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/Deflate
+  - SWCompression/LZ4 (4.8.6):
+    - BitByteData (~> 2.0)
+  - SWCompression/LZMA (4.8.6):
+    - BitByteData (~> 2.0)
+  - SWCompression/LZMA2 (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/LZMA
+  - SWCompression/SevenZip (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/LZMA2
+  - SWCompression/TAR (4.8.6):
+    - BitByteData (~> 2.0)
+  - SWCompression/XZ (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/LZMA2
+  - SWCompression/ZIP (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/Deflate
+  - SWCompression/Zlib (4.8.6):
+    - BitByteData (~> 2.0)
+    - SWCompression/Deflate
+
+DEPENDENCIES:
+  - CocoaAsyncSocket
+  - DataCompression
+  - RBSManager
+  - SWCompression
+
+SPEC REPOS:
+  trunk:
+    - BitByteData
+    - CocoaAsyncSocket
+    - DataCompression
+    - ObjectMapper
+    - RBSManager
+    - Starscream
+    - SWCompression
+
+SPEC CHECKSUMS:
+  BitByteData: 2422ed269fcddc44976d97f171a183d25ef535ce
+  CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
+  DataCompression: 630f9e7db6360b4d8929fb72fbd23689ca43bc16
+  ObjectMapper: 1eb41f610210777375fa806bf161dc39fb832b81
+  RBSManager: e1b866d98e5da7a2da1a6195f01441a4d6c900e3
+  Starscream: 4bb2f9942274833f7b4d296a55504dcfc7edb7b0
+  SWCompression: 9379873ad5e9f25b31db88c441649b59a4c2bab7
+
+PODFILE CHECKSUM: 446a4e9059f3fa61ee22336f441821eda9b64671
+
+COCOAPODS: 1.12.1
