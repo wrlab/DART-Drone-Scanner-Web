@@ -60,7 +60,7 @@ The installation may take a long time, please wait. For detailed steps and troub
 2. **Clone**
    ```bash
    git clone https://github.com/wrlab/DART-Drone-Scanner-Web.git
-   cd Drone-Scanner-Web
+   cd DART-Drone-Scanner-Web
    ```
 
 3. **Install dependencies (CocoaPods)**
