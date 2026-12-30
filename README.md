@@ -66,7 +66,7 @@ The installation may take a long time, please wait. For detailed steps and troub
 3. **Install dependencies (CocoaPods)**
    ```bash
    pod install
-   open WXR Browser.xcworkspace
+   open "WXR Browser.xcworkspace"
    ```
 
 ---
