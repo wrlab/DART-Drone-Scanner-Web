@@ -73,7 +73,7 @@ The installation may take a long time, please wait. For detailed steps and troub
 
 ## Related Repositories
 
-This app works together with the following components to form the complete **DART: Drone-based Autonomous Remote Inspection & Telemonitoring** system:
+This app works together with the following components to form the complete **DART: Drone-based Autonomous Reconstruction and Telemonitoring** system:
 
 - [**iPad Drone Controller**](https://github.com/She456/Drone-Controller)  
   Receives pose/goal data and issues DJI Mobile SDK commands to control the Phantom 4 Pro drone.
